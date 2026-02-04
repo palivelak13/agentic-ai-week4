@@ -1,3 +1,22 @@
+# from app.memory import init_memory
+# from app.planner_agent import planner_step
+# from app.executor_agent import executor_step
+
+# if __name__ == "__main__":
+#     goal = "Explain the Aurangabad college notice in simple words"
+
+#     memory = init_memory(goal)
+
+#     print("\n[MAIN] Starting Multi-Agent System")
+#     print("[MAIN] Goal:", goal)
+
+#     while not memory["completed"]:
+#         plan = planner_step(memory)
+#         executor_step(memory, plan)
+
+#     print("\n[MAIN] System finished cleanly")
+
+#week-4-assignment
 from app.memory import init_memory
 from app.planner_agent import planner_step
 from app.executor_agent import executor_step
@@ -12,6 +31,10 @@ if __name__ == "__main__":
 
     while not memory["completed"]:
         plan = planner_step(memory)
+
+        if plan == "stop":
+            break
+
         executor_step(memory, plan)
 
     print("\n[MAIN] System finished cleanly")
