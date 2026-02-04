@@ -22,7 +22,7 @@ from app.planner_agent import planner_step
 from app.executor_agent import executor_step
 
 if __name__ == "__main__":
-    goal = "Explain the Aurangabad college notice in simple words"
+    goal = "Explain the Aurangabad college notice in brief"
 
     memory = init_memory(goal)
 
